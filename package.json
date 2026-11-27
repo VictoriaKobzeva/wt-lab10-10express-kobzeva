@@ -1,0 +1,23 @@
+{
+  "name": "wt-lab10-10express-kobzeva",
+  "version": "1.0.0",
+  "description": "WT-10: REST API на Express с подключением PostgreSQL",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "express",
+    "postgresql",
+    "rest-api"
+  ],
+  "author": "Кобзева Виктория",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
