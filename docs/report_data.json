@@ -1,0 +1,19 @@
+{
+  "info": "{\"application\":\"Web Technologies\",\"technology\":\"Node.js + Express\",\"database\":\"PostgreSQL\"}",
+  "db_test": "{\"current_time\":\"2026-11-27T10:13:54.003Z\"}",
+  "products": "[{\"Id\":1,\"Name\":\"Ноутбук Lenovo IdeaPad\",\"Category\":\"Электроника\",\"Price\":2499,\"IsAvailable\":true,\"CreatedAt\":\"2026-11-27T10:11:33.149Z\",\"Description\":\"Ноутбук для учёбы и работы, 16 ГБ ОЗУ\"},{\"Id\":2,\"Name\":\"Мышь Logitech M185\",\"Category\":\"Аксессуары\",\"Price\":49.9,\"IsAvailable\":true,\"CreatedAt\":\"2026-11-27T10:11:33.149Z\",\"Description\":\"Беспроводная мышь с USB-приёмником\"},{\"Id\":3,\"Name\":\"Клавиатура A4Tech\",\"Category\":\"Аксессуары\",\"Price\":129,\"IsAvailable\":false,\"CreatedAt\":\"2026-11-27T10:11:33.149Z\",\"Description\":\"Мембранная клавиатура, раскладка RU\"},{\"Id\":4,\"Name\":\"Монитор Dell 24\\\"\",\"Category\":\"Электроника\",\"Price\":899,\"IsAvailable\":true,\"CreatedAt\":\"2026-11-27T10:11:33.149Z\",\"Description\":\"IPS-монитор Full HD с HDMI\"}]",
+  "product_one": "{\"Id\":1,\"Name\":\"Ноутбук Lenovo IdeaPad\",\"Category\":\"Электроника\",\"Price\":2499,\"IsAvailable\":true,\"CreatedAt\":\"2026-11-27T10:11:33.149Z\",\"Description\":\"Ноутбук для учёбы и работы, 16 ГБ ОЗУ\"}",
+  "search": "[{\"Id\":3,\"Name\":\"Клавиатура A4Tech\",\"Category\":\"Аксессуары\",\"Price\":129,\"IsAvailable\":false,\"CreatedAt\":\"2026-11-27T10:11:33.149Z\",\"Description\":\"Мембранная клавиатура, раскладка RU\"}]",
+  "not_found_route": "{\"error\":\"Маршрут не найден\"}",
+  "create_status": 201,
+  "create": "{\"Id\":6,\"Name\":\"Клавиатура\",\"Category\":\"Аксессуары\",\"Price\":150,\"IsAvailable\":true,\"CreatedAt\":\"2026-11-27T10:13:54.489Z\",\"Description\":\"Механическая клавиатура\"}",
+  "update_status": 200,
+  "update": "{\"Id\":6,\"Name\":\"Клавиатура Pro\",\"Category\":\"Аксессуары\",\"Price\":220,\"IsAvailable\":true,\"CreatedAt\":\"2026-11-27T10:13:54.489Z\",\"Description\":\"Обновлённое описание\"}",
+  "invalid_status": 400,
+  "invalid": "{\"error\":\"Некорректные данные товара\",\"details\":[\"Поле name обязательно и должно быть строкой\",\"Поле category обязательно и должно быть строкой\",\"Поле price должно быть неотрицательным числом\",\"Поле isAvailable обязательно и должно быть true или false\"]}",
+  "delete_status": 200,
+  "delete": "{\"message\":\"Товар удалён\",\"product\":{\"Id\":6,\"Name\":\"Клавиатура Pro\",\"Category\":\"Аксессуары\",\"Price\":220,\"IsAvailable\":true,\"CreatedAt\":\"2026-11-27T10:13:54.489Z\",\"Description\":\"Обновлённое описание\"}}",
+  "deleted_get_status": 404,
+  "deleted_get": "{\"error\":\"Товар не найден\"}",
+  "root": "{\"application\":\"WT-10. REST API на Express\",\"author\":\"Кобзева Виктория\",\"technology\":\"Node.js + Express\",\"database\":\"PostgreSQL\",\"node\":\"v22.23.5\",\"endpoints\":[\"GET /\",\"GET /api/info\",\"GET /api/db-test\",\"GET /api/products\",\"GET /api/products/:id\",\"GET /api/products/search?name=...\",\"POST /api/products\",\"PUT /api/products/:id\",\"DELETE /api/products/:id\"]}"
+}

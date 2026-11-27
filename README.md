@@ -7,7 +7,7 @@ REST API для предметной области «Товары»: Node.js, E
 
 - **GitHub:** <https://github.com/VictoriaKobzeva/wt-lab10-10express-kobzeva>
 - **Демо на Render:** <https://wt-lab10-10express-kobzeva.onrender.com>
-- **Отчёт:** `docs/wt-lab10-kobzeva.docx`
+- **Отчёт:** `wt-lab10-kobzeva.docx` (исходник — `docs/build_report.py`)
 - **Node.js:** 22.23.5
 
 ## Структура проекта
